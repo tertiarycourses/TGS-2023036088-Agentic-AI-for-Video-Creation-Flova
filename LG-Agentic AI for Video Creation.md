@@ -1753,11 +1753,18 @@ Two days, three kinds of agent, one series.
 - Flova CLI for AI Agents — https://www.flova.ai/en/agent-cli/
 - Flova CLI setup guide — https://cli.flova.ai/flovaCLI-setup.md
 - Flova docs — Create and Manage Skills — https://www.flova.ai/en/docs/features/skill/create-edit/
+- Higgsfield AI (22 Oct 2026) How We Made an AI Short Drama That Looks Like a Real Movie, 19:59 (YouTube)
+- Andy Lo (31 Oct 2026) Micro Dramas Made $11B. Make One a Day With Claude (Full Workflow), 11:53 (YouTube)
+- Roboverse (17 Oct 2026) How to Make VIRAL Micro Dramas With AI (Full Workflow), 24:16 (YouTube)
+- Roboverse (15 Nov 2026) How to Start Making AI Micro Dramas Before 2027 (Full Guide), 19:35 (YouTube)
+- Mira AI (17 Nov 2026) The Only AI Micro Drama Tutorial You Need, 11:45 (YouTube)
 - LahLah Video (GitHub) — https://github.com/alfredang/LahLahVideo
 - Flova pricing and credits FAQ — https://www.flova.ai/en/pricing/
 - Hermes Agent — https://hermes-agent.nousresearch.com/
 - Hermes Agent documentation — https://hermes-agent.nousresearch.com/docs
 - Hermes Skills Hub — https://hermes-agent.nousresearch.com/docs/skills
+- Rob The AI Guy (2026) This NEW AI Video Agent Creates & Edits Videos in Seconds (YouTube)
+- Isa does AI (2026) How to Make a Micro Drama with AI (Full Guide) (YouTube)
 - EBU R 128 Loudness normalisation and permitted maximum level — https://tech.ebu.ch/publications/r128
 - W3C WCAG 2.2 — 1.2.2 Captions (Prerecorded) — https://www.w3.org/TR/WCAG22/
 - YouTube Help — Disclosing altered or synthetic content — https://support.google.com/youtube/answer/14328491
@@ -1769,6 +1776,7 @@ Two days, three kinds of agent, one series.
 - The Hollywood Reporter (2026) Two-thirds of microdramas released in the latest quarter outside China were AI generated (Owl & Co.) — https://www.hollywoodreporter.com/business/digital/ai-generated-microdramas-two-thirds-all-releases-1236735402
 - Billboard (Sept 2025) AI music artist Xania Monet signs multimillion-dollar record deal — https://www.billboard.com/pro/ai-music-artist-xania-monet-multimillion-dollar-record-deal
 - Business Insider (Nov 2023) Meet the AI model earning up to $11,000 a month — https://www.businessinsider.com/ai-influencer-aitana-clueless-agency-tech-spain-2023-11
+- Theoretically Media (2 Nov 2026) PLANET HELL, AI sci-fi short (Seedance 2.5) (YouTube)
 - CNN (4 Feb 2024) Finance worker pays out $25 million after video call with deepfake "chief financial officer" — https://www.cnn.com/2024/02/04/asia/deepfake-cfo-scam-hong-kong-intl-hnk
 - CISAC / PMP Strategy (Dec 2024) Study on the economic impact of generative AI in music and audiovisual — https://www.cisac.org/services/reports-and-research/cisacpmp-strategy-ai-study
 - MIT Technology Review (20 May 2025) We did the math on AI's energy footprint — https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech

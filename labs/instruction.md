@@ -121,11 +121,11 @@ Hermes (profiles, Kanban, dashboard, cron) + Flova skill · about 50 minutes · 
 
 ## 6. Sources
 
-- Higgsfield AI, "How We Made an AI Short Drama That Looks Like a Real Movie" (YouTube; search the title on YouTube)
-- Andy Lo, "Micro Dramas Made $11B. Make One a Day With Claude" (YouTube; search the title on YouTube)
-- Roboverse, "How to Make VIRAL Micro Dramas With AI (Full Workflow)" (YouTube; search the title on YouTube)
-- Roboverse, "How to Start Making AI Micro Dramas Before 2027" (YouTube; search the title on YouTube)
-- Mira AI, "The Only AI Micro Drama Tutorial You Need" (YouTube; search the title on YouTube)
+- Higgsfield AI, "How We Made an AI Short Drama That Looks Like a Real Movie" (YouTube)
+- Andy Lo, "Micro Dramas Made $11B. Make One a Day With Claude" (YouTube)
+- Roboverse, "How to Make VIRAL Micro Dramas With AI (Full Workflow)" (YouTube)
+- Roboverse, "How to Start Making AI Micro Dramas Before 2027" (YouTube)
+- Mira AI, "The Only AI Micro Drama Tutorial You Need" (YouTube)
 - Flova docs: https://www.flova.ai/en/docs/features/skill/create-edit/
 - LahLah Video: https://github.com/alfredang/LahLahVideo
 
