@@ -117,7 +117,7 @@ creative-brief.md, script-v1.md and script-review.md for Episode 1
 
 - Ask the agent for a 30-second cut-down of the same script and compare which scenes survive.
 
-> **Why it matters:** The cheapest place to fix a video is the script. Every edit you decide now is a regeneration you will not pay for later.
+> **The cheapest place to fix a video is the script. Every edit you decide now is a regeneration you will not pay for later.**
 
 ## Next
 

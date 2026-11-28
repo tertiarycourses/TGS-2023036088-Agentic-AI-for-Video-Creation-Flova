@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Lab 03 prompts — Create Episode 1 with the Flova Video Agent</title><style>
+:root{--ink:#21201C;--muted:#6B6862;--accent:#D97757;--teal:#2F7F7A;
+--cream:#FAF9F5;--card:#fff;--rule:#E5E1D8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,
+"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);
+line-height:1.5}main{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}.card{background:var(--card);
+border:1px solid var(--rule);border-radius:12px;padding:16px 18px;
+margin:14px 0}.row{display:flex;gap:10px;align-items:center;
+justify-content:space-between;flex-wrap:wrap}.label{font-weight:700}
+pre{white-space:pre-wrap;background:#F4F1EA;border-radius:8px;padding:12px;
+font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 0}
+mark{background:#FDE7C8;border-radius:3px;padding:0 2px}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:8px;
+padding:9px 14px;cursor:pointer;background:var(--accent);color:#fff;
+text-decoration:none;display:inline-block}.btn.alt{background:var(--teal)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+button:focus-visible,.btn:focus-visible{outline:3px solid #1f6feb;
+outline-offset:2px}.toast{position:fixed;bottom:18px;left:50%;
+transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px
+16px;border-radius:8px;opacity:0;transition:opacity .2s}.toast.show{
+opacity:1}ol li,ul li{margin:4px 0}table{border-collapse:collapse;
+width:100%}td,th{border-bottom:1px solid var(--rule);padding:8px;
+text-align:left;vertical-align:top}.tag{font-size:13px;color:var(--teal);
+font-weight:600}
+</style></head><body><main><p><a class="btn ghost" href="../index.html">← Labs home</a> <a class="btn alt" href="../prompts.html">Every prompt</a> <a class="btn" href="https://www.flova.ai/" target="_blank" rel="noopener">Open Flova</a></p><h1>Lab 03 — Create Episode 1 with the Flova Video Agent</h1><p class="sub">Flova (flova.ai) — an AI video agent, with the course&#x27;s Flova skills · about 75 minutes · K2, A4 (preparation)</p><p>Direct a video agent through brief, storyboard, generation and assembly — confirming at each checkpoint instead of hoping.</p><h2>Steps</h2><ol><li><b>Sign in</b> — Go to flova.ai and sign up or sign in. Check your credits; use the trainer&#x27;s team account if you are short.</li><li><b>Upload the skills</b> — + → Skills → Upload local Skill file → Folder: upload each flova-* folder in ../skills. Enable them.</li><li><b>Build the Elements</b> — Prompt A (flova-reference-sheets): Rachel, Ah Ma, the tin and the HDB living room. Approve each sheet.</li><li><b>Brief and storyboard</b> — Prompt B (flova-storyboard): Creative Brief, five story rules, one image per shot; it pauses for you.</li><li><b>Check the storyboard</b> — Compare it with yours; Prompt C corrects shots that differ. Check every face, then reply APPROVED.</li><li><b>Opening first, previews</b> — Prompt D (flova-video-create): the opening to lock the voices, then previews; finals only for approved previews.</li><li><b>Rough cut and export</b> — Let Flova assemble the rough cut. Export v1 at 720p. Log every checkpoint decision.</li></ol><h2>Prompts</h2><p class="sub">Change only the <mark>[HIGHLIGHTED]</mark> words, then Copy and paste into the agent named on the prompt.</p><section class="card"><div class="row"><span class="label">PROMPT A — build the Elements (flova-reference-sheets)</span><button onclick="copyText('p0')" aria-label="Copy PROMPT A — build the Elements (flova-reference-sheets)">Copy</button></div><pre id="p0">Use the flova-reference-sheets skill.
+
+Film look for every prompt: warm slice-of-life look, soft
+natural window light, kopi brown, cream and teal accents,
+gentle film grain, Singapore HDB interiors.
+
+Make Elements for @Rachel, @AhMa, @BlueTin and
+@HDB_living_room from the character bible (attached).
+Rachel: round tortoiseshell glasses, mustard-yellow cardigan.
+Ah Ma: jade bangle on the left wrist, floral blouse.
+Characters: grey sheets, three panels, one face. The room
+is empty, in a wide three-quarter view. The tin: closed, open,
+envelopes out, the dent close up. Show the credit cost first.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — brief and storyboard (flova-storyboard)</span><button onclick="copyText('p1')" aria-label="Copy PROMPT B — brief and storyboard (flova-storyboard)">Copy</button></div><pre id="p1">Use the flova-storyboard skill. Create Episode 1 of
+Kopi &amp; Coins, &quot;The Rainy-Day Tin&quot;: a 60-second vertical (9:16)
+money story for young working adults in Singapore, cast
+@Rachel, @AhMa and @BlueTin, set in @HDB_living_room.
+
+Follow my storyboard (attached): six shots - the dead laptop
+and the $1,400 quote, the video call with Ah Ma, the blue tin,
+three savings buckets on payday, six months later paying
+calmly for a cracked phone, and the end card. Check it against
+the five story rules, draw one image per shot, and pause for
+my approval before any video.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — correct the storyboard</span><button onclick="copyText('p2')" aria-label="Copy PROMPT C — correct the storyboard">Copy</button></div><pre id="p2">Before generating, change the storyboard to match mine:
+- Shot 2 is a medium shot. Keep Rachel on the left of frame
+  and Ah Ma on the right for the whole call.
+- Shot 3 is a close-up insert of the tin. The lid opens to
+  show three envelopes labelled RAINY DAY, ANG PAO, HOLIDAY.
+- Shot 4 needs the on-screen text &quot;Rule 1: rainy day first.&quot;
+Keep every other shot. Show me the revised storyboard.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — opening first, then previews (flova-video-create)</span><button onclick="copyText('p3')" aria-label="Copy PROMPT D — opening first, then previews (flova-video-create)">Copy</button></div><pre id="p3">Use the flova-video-create skill. The storyboard is APPROVED.
+
+Make the opening (shots 1-2) first as previews and stop, so I
+can check the look and Rachel&#x27;s and Ah Ma&#x27;s voices. On my OK,
+preview the other shots. Narration in Rachel&#x27;s voice, gentle
+piano music. No captions or text in the shots: they go on in
+the edit. Render finals only for the previews I approve, then
+assemble the rough cut and export v1 at 720p. Show the credit
+cost before each round.</pre></section><h2>Check your work</h2><ul><li>The four flova-* skills are uploaded and enabled.</li><li>Rachel, Ah Ma, the blue tin and the HDB living room exist as Elements; each character sheet shows exactly one face.</li><li>The Creative Brief is set to 9:16, 60 seconds and English.</li><li>You paused at the storyboard checkpoint; the opening was previewed and the voices approved before the other shots.</li><li>The storyboard matches your six shots (or you recorded why not).</li><li>Rachel looks the same in every shot of the rough cut.</li><li>v1 is exported and your checkpoint log is saved.</li></ul></main><div id="toast" class="toast" role="status" aria-live="polite">Copied — paste it into the agent</div><script>
+function copyText(id){const t=document.getElementById(id).innerText;
+const done=()=>{const s=document.getElementById('toast');s.classList.add('show');
+setTimeout(()=>s.classList.remove('show'),1400)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);
+a.select();document.execCommand('copy');a.remove();done()}}
+</script></body></html>

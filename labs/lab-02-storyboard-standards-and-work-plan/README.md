@@ -122,7 +122,7 @@ character-bible.md, storyboard.md, editing-standards.md and work-plan.csv
 
 - Ask the agent to turn editing-standards.md into a yes/no checklist you can reuse in Lab 4.
 
-> **Why it matters:** Standards written down are standards an agent can follow. Standards in your head are surprises at review time.
+> **Standards written down are standards an agent can follow. Standards in your head are surprises at review time.**
 
 ## Next
 

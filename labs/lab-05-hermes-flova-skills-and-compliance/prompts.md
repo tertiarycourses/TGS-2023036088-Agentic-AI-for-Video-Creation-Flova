@@ -29,8 +29,8 @@ skill is listed.
 ```
 /kopi-compliance-review Review Episode 1 v2 of Kopi & Coins.
 Use the notes in episode-01-v2-notes.md and, through the Flova
-skill, read the real project state of "EP01 The Rainy-Day Tin":
-its storyboard, captions, music and export settings.
+skill, read the real project state of "EP01 The Rainy-Day Tin"
+(its storyboard, captions, music and export settings).
 
 Write compliance-report.md: one row per finding with the
 standard it breaks, the evidence, the risk (high, medium, low)

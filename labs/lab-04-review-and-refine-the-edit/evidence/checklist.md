@@ -6,7 +6,7 @@ Capture a screenshot or file for each line. Evidence beats a description.
 - [ ] qc-report.md records a value and PASS or FAIL for every parameter.
 - [ ] Each of your three fixes names its solution type.
 - [ ] Only the broken shots were regenerated.
-- [ ] v2 is 1080x1920, about 60 seconds, captions on, disclaimer on the end card.
+- [ ] v2 is 1080x1920, about 60 seconds, with name cards, captions and the disclaimer on the end card, finished with the flova-video-edit skill (Flova or LahLah Video).
 - [ ] The fix log shows each failed item re-checked after the fix.
 
 ## Notes

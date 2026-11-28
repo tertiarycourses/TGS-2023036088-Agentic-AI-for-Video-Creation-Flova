@@ -10,9 +10,11 @@
   5. Colours:
 - **How they move:**
 - **How they speak:**
-- **Reference-image prompt (front view, neutral light, plain background):**
+- **Signature detail (nobody else has it):**
+- **Voice (pitch, pace, texture, accent):**
+- **Sheet prompt (plain grey; full-body front with the face out of frame, full-body back, face close-up; one face):**
 
 ## Props
 ### The blue tin
 - Colour, size, dent, lid, the three envelope labels:
-- Reference-image prompt:
+- Prop sheet prompt (every angle and state the story needs):

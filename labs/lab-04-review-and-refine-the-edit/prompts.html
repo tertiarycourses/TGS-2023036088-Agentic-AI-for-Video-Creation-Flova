@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Lab 04 prompts — Review and Refine the Edit</title><style>
+:root{--ink:#21201C;--muted:#6B6862;--accent:#D97757;--teal:#2F7F7A;
+--cream:#FAF9F5;--card:#fff;--rule:#E5E1D8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,
+"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);
+line-height:1.5}main{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}.card{background:var(--card);
+border:1px solid var(--rule);border-radius:12px;padding:16px 18px;
+margin:14px 0}.row{display:flex;gap:10px;align-items:center;
+justify-content:space-between;flex-wrap:wrap}.label{font-weight:700}
+pre{white-space:pre-wrap;background:#F4F1EA;border-radius:8px;padding:12px;
+font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 0}
+mark{background:#FDE7C8;border-radius:3px;padding:0 2px}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:8px;
+padding:9px 14px;cursor:pointer;background:var(--accent);color:#fff;
+text-decoration:none;display:inline-block}.btn.alt{background:var(--teal)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+button:focus-visible,.btn:focus-visible{outline:3px solid #1f6feb;
+outline-offset:2px}.toast{position:fixed;bottom:18px;left:50%;
+transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px
+16px;border-radius:8px;opacity:0;transition:opacity .2s}.toast.show{
+opacity:1}ol li,ul li{margin:4px 0}table{border-collapse:collapse;
+width:100%}td,th{border-bottom:1px solid var(--rule);padding:8px;
+text-align:left;vertical-align:top}.tag{font-size:13px;color:var(--teal);
+font-weight:600}
+</style></head><body><main><p><a class="btn ghost" href="../index.html">← Labs home</a> <a class="btn alt" href="../prompts.html">Every prompt</a> <a class="btn" href="https://www.flova.ai/" target="_blank" rel="noopener">Open Flova</a></p><h1>Lab 04 — Review and Refine the Edit</h1><p class="sub">Flova (Storyboard, Timeline, chat) + LahLah Video (optional) + QC checklist · about 60 minutes · K2, K3, A4, A5</p><p>Review edited footage twice — once for story and emotion, once against technical parameters — then fix only what needs fixing.</p><h2>Steps</h2><ol><li><b>Watch as a viewer</b> — Play v1 on your phone, full screen, sound on. Note where your attention drops.</li><li><b>Review story and emotion</b> — Fill story-review.md scene by scene: intended feeling, actual feeling, proposed change.</li><li><b>Check the parameters</b> — Work through qc-checklist.md: resolution, aspect ratio, frame rate, duration, loudness, captions, continuity.</li><li><b>Choose three fixes</b> — Pick the three issues that matter most and the solution type for each.</li><li><b>Fix in Flova</b> — Use Prompt A in the project chat; use the Timeline for timing and volume. Regenerate single shots only.</li><li><b>Finish and export v2</b> — Prompt B (flova-video-edit): on Flova&#x27;s timeline or in LahLah Video. Export 1080p; re-check.</li></ol><h2>Prompts</h2><p class="sub">Change only the <mark>[HIGHLIGHTED]</mark> words, then Copy and paste into the agent named on the prompt.</p><section class="card"><div class="row"><span class="label">PROMPT A — targeted fixes in Flova</span><button onclick="copyText('p0')" aria-label="Copy PROMPT A — targeted fixes in Flova">Copy</button></div><pre id="p0">Make these three changes to the current cut and keep
+everything else exactly as it is:
+
+1. Shot 4 drags. Shorten it to 8 seconds and add a quick
+   montage of three payday transfers.
+2. The music is too loud under the narration. Duck the music
+   by about 8 dB whenever Rachel speaks.
+3. In shot 5 Rachel&#x27;s glasses are missing. Regenerate shot 5
+   only, using @Rachel exactly.
+
+Then regenerate the auto captions, check every caption against
+the narration, and show me the updated timeline.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — finish the cut (flova-video-edit)</span><button onclick="copyText('p1')" aria-label="Copy PROMPT B — finish the cut (flova-video-edit)">Copy</button></div><pre id="p1">Use the flova-video-edit skill to finish EP01 v2.
+Route: [Flova timeline | LahLah Video].
+
+- Name cards the first time we meet Rachel (&quot;Rachel Tan, 29&quot;)
+  and Ah Ma (&quot;Ah Ma, 74&quot;).
+- Captions on every spoken line, two lines at most, above the
+  bottom 35% of the frame.
+- Music ducked under the narration; end card held 4 s with the
+  call to action and the disclaimer.
+- Export EP01_v2.mp4 at 1080x1920 and give me the QC table
+  measured from the file.
+
+LahLah Video: export the shots as S01-SH01.mp4 ..., run
+make_lahlah_edit.py on the folder, open lahlah-edit.json.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — ask the agent to check its work</span><button onclick="copyText('p2')" aria-label="Copy PROMPT C — ask the agent to check its work">Copy</button></div><pre id="p2">Before I export, list for this cut: total duration, aspect
+ratio, resolution, frame rate, whether captions are on every
+spoken line, and any shot where a character&#x27;s look differs
+from their Element. Do not change anything — just report.</pre></section><h2>Check your work</h2><ul><li>story-review.md covers all six scenes with intended feeling, actual feeling and a proposed change.</li><li>qc-report.md records a value and PASS or FAIL for every parameter.</li><li>Each of your three fixes names its solution type.</li><li>Only the broken shots were regenerated.</li><li>v2 is 1080x1920, about 60 seconds, with name cards, captions and the disclaimer on the end card, finished with the flova-video-edit skill (Flova or LahLah Video).</li><li>The fix log shows each failed item re-checked after the fix.</li></ul></main><div id="toast" class="toast" role="status" aria-live="polite">Copied — paste it into the agent</div><script>
+function copyText(id){const t=document.getElementById(id).innerText;
+const done=()=>{const s=document.getElementById('toast');s.classList.add('show');
+setTimeout(()=>s.classList.remove('show'),1400)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);
+a.select();document.execCommand('copy');a.remove();done()}}
+</script></body></html>

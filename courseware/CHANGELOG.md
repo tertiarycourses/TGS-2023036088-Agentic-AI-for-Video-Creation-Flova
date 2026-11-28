@@ -1,5 +1,11 @@
 # Courseware Changelog
 
+## v5.2 - 28 November 2026 — Flova + Hermes edition
+
+- Four Flova skills extracted from five micro-drama workflows on YouTube (Higgsfield AI, Andy Lo, Roboverse x2, Mira AI): `flova-reference-sheets`, `flova-storyboard`, `flova-video-create` and `flova-video-edit`. Markdown-only folders that upload to Flova (+ > Skills > Upload local Skill file > Folder) and load in Hermes (`~/.hermes/skills/`).
+- Labs 3-5 updated: Lab 3 runs on the skills (Elements as one-face sheets, storyboard images, opening first, previews then finals); Lab 4 finishes the cut on Flova's timeline or in LahLah Video (`make_lahlah_edit.py`); Lab 5 loads the same skills into Hermes. New `labs/skills/`, `labs/instruction.pdf`, `labs/index.html`, the prompt link page `labs/prompts.html` and a `prompts.html` per lab.
+- New slides: One Face per Sheet, Four Flova Skills, Five Story Rules, Finish on Flova or Hand Off to LahLah Video; the Hermes skills table adds the course skills. Deck 155 slides. Assessment papers unchanged.
+
 ## v5.1 - 9 November 2026 — Flova + Hermes edition
 
 - Same design system as the Claude + Higgsfield edition (v6.2): big-number, video and Shorts layouts, the light download panel (Install Hermes Agent) and a "Login to LMS and Download Course Material" slide with the real TMS sign-in screenshot after the Ground Rules.

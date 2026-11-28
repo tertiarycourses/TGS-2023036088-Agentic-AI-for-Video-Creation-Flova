@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Every prompt — Agentic AI for Video Creation</title><style>
+:root{--ink:#21201C;--muted:#6B6862;--accent:#D97757;--teal:#2F7F7A;
+--cream:#FAF9F5;--card:#fff;--rule:#E5E1D8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,
+"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);
+line-height:1.5}main{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}.card{background:var(--card);
+border:1px solid var(--rule);border-radius:12px;padding:16px 18px;
+margin:14px 0}.row{display:flex;gap:10px;align-items:center;
+justify-content:space-between;flex-wrap:wrap}.label{font-weight:700}
+pre{white-space:pre-wrap;background:#F4F1EA;border-radius:8px;padding:12px;
+font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 0}
+mark{background:#FDE7C8;border-radius:3px;padding:0 2px}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:8px;
+padding:9px 14px;cursor:pointer;background:var(--accent);color:#fff;
+text-decoration:none;display:inline-block}.btn.alt{background:var(--teal)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+button:focus-visible,.btn:focus-visible{outline:3px solid #1f6feb;
+outline-offset:2px}.toast{position:fixed;bottom:18px;left:50%;
+transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px
+16px;border-radius:8px;opacity:0;transition:opacity .2s}.toast.show{
+opacity:1}ol li,ul li{margin:4px 0}table{border-collapse:collapse;
+width:100%}td,th{border-bottom:1px solid var(--rule);padding:8px;
+text-align:left;vertical-align:top}.tag{font-size:13px;color:var(--teal);
+font-weight:600}
+</style></head><body><main><p><a class="btn ghost" href="index.html">← Labs home</a> <a class="btn alt" href="instruction.pdf">instruction.pdf</a> <a class="btn" href="https://www.flova.ai/" target="_blank" rel="noopener">Open Flova</a></p><h1>Every Prompt, One Click — Agentic AI for Video Creation</h1><p class="sub">TGS-2023036088 · Flova + Hermes edition · v5.2. Change only the <mark>[HIGHLIGHTED]</mark> words, Copy, paste into the agent the lab names.</p><section class="card"><h2 style="margin-top:0">The skills</h2><p>Flova: + → Skills → Upload local Skill file → Folder. Hermes: copy into ~/.hermes/skills.</p><p><a class="btn ghost" href="skills/flova-reference-sheets.zip" download>flova-reference-sheets.zip</a> <a class="btn ghost" href="skills/flova-storyboard.zip" download>flova-storyboard.zip</a> <a class="btn ghost" href="skills/flova-video-create.zip" download>flova-video-create.zip</a> <a class="btn ghost" href="skills/flova-video-edit.zip" download>flova-video-edit.zip</a> <a class="btn ghost" href="skills/kopi-compliance-review.zip" download>kopi-compliance-review.zip</a></p></section><h2>Labs</h2><ol><li><a href="#lab01">Lab 01 — Plan the Story with a Single AI Agent</a></li><li><a href="#lab02">Lab 02 — Storyboard, Editing Standards and Work Plan</a></li><li><a href="#lab03">Lab 03 — Create Episode 1 with the Flova Video Agent</a></li><li><a href="#lab04">Lab 04 — Review and Refine the Edit</a></li><li><a href="#lab05">Lab 05 — Hermes, Flova, Skills and a Compliance Review</a></li><li><a href="#lab06">Lab 06 — A Multi-Agent Video Studio on Kanban</a></li></ol><h2 id="lab01">Lab 01 — Plan the Story with a Single AI Agent</h2><p class="sub">ChatGPT (or Claude / Gemini) — one AI agent · <a href="lab-01-plan-the-story-with-one-agent/prompts.html">lab prompt page</a> · <a href="lab-01-plan-the-story-with-one-agent/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — creative brief</span><button onclick="copyText('l1p0')" aria-label="Copy PROMPT A — creative brief">Copy</button></div><pre id="l1p0">You are a video producer for Kopi &amp; Coins. Read the two
+attached files.
+
+Write a one-page creative brief for Episode 1, &quot;The Rainy-Day
+Tin&quot;, as Markdown with these headings: audience, the one
+message, platform and format (9:16, 60 seconds), tone, story
+logline, characters, call to action, must include, must avoid.
+
+Rules: general money education only. No product names, no
+promised returns, no numbers we cannot source. Ask me up to
+three questions before you write if anything is unclear.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — the 60-second script</span><button onclick="copyText('l1p1')" aria-label="Copy PROMPT B — the 60-second script">Copy</button></div><pre id="l1p1">Using the approved brief, write the script for Episode 1.
+
+Six scenes, timed to exactly 60 seconds:
+hook (0-5s), set-up, turn, choice, payoff, end card (55-60s).
+
+For each scene give: time range, what we SEE, voice-over or
+dialogue, on-screen text, and sound (music cue or effect).
+Keep spoken lines short — under 140 words in total.
+End card: &quot;Start your rainy-day tin this payday.&quot; plus the
+disclaimer from the studio brief.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — script review for edits</span><button onclick="copyText('l1p2')" aria-label="Copy PROMPT C — script review for edits">Copy</button></div><pre id="l1p2">Review script-v1 as a video editor before production.
+
+Make a table, one row per scene: scene, what the scene must
+make the viewer feel, the edit types it needs (for example cut,
+cutaway or B-roll, match cut, montage, J or L cut, text
+overlay, speed ramp, transition, music cue), and why each edit
+serves the story.
+
+Then list two scenes where a different edit would be stronger,
+and say what you would change.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — quality-issue forecast</span><button onclick="copyText('l1p3')" aria-label="Copy PROMPT D — quality-issue forecast">Copy</button></div><pre id="l1p3">For the same six scenes, forecast the quality issues we are
+most likely to meet when an AI video agent makes this episode.
+
+Group them as: technical (picture and sound), AI generation
+(for example face drift, extra fingers, garbled text), story
+and continuity, and compliance (music rights, disclaimer,
+misleading money claims).
+
+For each issue give the scene, how we would notice it, and
+one way to prevent it in the prompt or the edit.</pre></section><h2 id="lab02">Lab 02 — Storyboard, Editing Standards and Work Plan</h2><p class="sub">ChatGPT (same chat) + a spreadsheet · <a href="lab-02-storyboard-standards-and-work-plan/prompts.html">lab prompt page</a> · <a href="lab-02-storyboard-standards-and-work-plan/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — character bible</span><button onclick="copyText('l2p0')" aria-label="Copy PROMPT A — character bible">Copy</button></div><pre id="l2p0">Create a character bible for Kopi &amp; Coins as Markdown.
+
+For Rachel Tan (29), Ah Ma (74) and the blue butter-cookie
+tin, give: role in the story, five visible traits that must
+never change (face, hair, clothing, accessories, colours), how
+they move and speak, and one reference-image prompt each
+(front view, neutral light, plain background).
+
+Rachel: shoulder-length black hair, round tortoiseshell
+glasses, mustard-yellow cardigan over a white T-shirt.
+Ah Ma: short silver permed hair, jade bangle, floral blouse.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — six-shot storyboard</span><button onclick="copyText('l2p1')" aria-label="Copy PROMPT B — six-shot storyboard">Copy</button></div><pre id="l2p1">Turn script-v1 into a six-shot storyboard as a Markdown table.
+
+Columns: shot, time, shot size (ECU, CU, MCU, MS, WS), camera
+angle, camera movement, action (one only), characters, sound,
+on-screen text, continuity line (what must stay the same as the
+previous shot).
+
+Keep 9:16 framing in mind: faces in the upper third, text clear
+of the bottom 20% of the frame. Respect the 180-degree rule in
+the video-call scene.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — editing standards and guidelines</span><button onclick="copyText('l2p2')" aria-label="Copy PROMPT C — editing standards and guidelines">Copy</button></div><pre id="l2p2">Write editing-standards.md: the rules every Kopi &amp; Coins
+episode must meet before it is published.
+
+Sections:
+1. Brand: colours, fonts, logo position, end card.
+2. Story: hook in the first 3 seconds, one message, pacing.
+3. Captions: always on, accuracy, line length, safe area.
+4. Audio: dialogue clarity, music under voice, loudness target.
+5. Legal: music and image rights, no personal data, money
+   messaging (general education only, no promised returns,
+   disclaimer), labelling AI-generated content.
+6. Platform: 9:16, 1080x1920, frame rate, duration limits.
+
+Make every rule checkable, with a number or a yes/no test.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — post-production work plan</span><button onclick="copyText('l2p3')" aria-label="Copy PROMPT D — post-production work plan">Copy</button></div><pre id="l2p3">Create a post-production work plan for Episode 1 as CSV with
+columns: stage, task, owner, start day, duration (hours),
+depends on, review gate, done when.
+
+Stages in order: references and elements, generation, assembly
+(rough cut), story review, fine cut, sound mix, captions,
+technical QC, compliance review, approval, export, publish.
+
+We have 10 working days. Put a human approval gate before
+publish, and allow one day for regenerating failed shots.</pre></section><h2 id="lab03">Lab 03 — Create Episode 1 with the Flova Video Agent</h2><p class="sub">Flova (flova.ai) — an AI video agent, with the course&#x27;s Flova skills · <a href="lab-03-create-episode-1-in-flova/prompts.html">lab prompt page</a> · <a href="lab-03-create-episode-1-in-flova/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — build the Elements (flova-reference-sheets)</span><button onclick="copyText('l3p0')" aria-label="Copy PROMPT A — build the Elements (flova-reference-sheets)">Copy</button></div><pre id="l3p0">Use the flova-reference-sheets skill.
+
+Film look for every prompt: warm slice-of-life look, soft
+natural window light, kopi brown, cream and teal accents,
+gentle film grain, Singapore HDB interiors.
+
+Make Elements for @Rachel, @AhMa, @BlueTin and
+@HDB_living_room from the character bible (attached).
+Rachel: round tortoiseshell glasses, mustard-yellow cardigan.
+Ah Ma: jade bangle on the left wrist, floral blouse.
+Characters: grey sheets, three panels, one face. The room
+is empty, in a wide three-quarter view. The tin: closed, open,
+envelopes out, the dent close up. Show the credit cost first.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — brief and storyboard (flova-storyboard)</span><button onclick="copyText('l3p1')" aria-label="Copy PROMPT B — brief and storyboard (flova-storyboard)">Copy</button></div><pre id="l3p1">Use the flova-storyboard skill. Create Episode 1 of
+Kopi &amp; Coins, &quot;The Rainy-Day Tin&quot;: a 60-second vertical (9:16)
+money story for young working adults in Singapore, cast
+@Rachel, @AhMa and @BlueTin, set in @HDB_living_room.
+
+Follow my storyboard (attached): six shots - the dead laptop
+and the $1,400 quote, the video call with Ah Ma, the blue tin,
+three savings buckets on payday, six months later paying
+calmly for a cracked phone, and the end card. Check it against
+the five story rules, draw one image per shot, and pause for
+my approval before any video.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — correct the storyboard</span><button onclick="copyText('l3p2')" aria-label="Copy PROMPT C — correct the storyboard">Copy</button></div><pre id="l3p2">Before generating, change the storyboard to match mine:
+- Shot 2 is a medium shot. Keep Rachel on the left of frame
+  and Ah Ma on the right for the whole call.
+- Shot 3 is a close-up insert of the tin. The lid opens to
+  show three envelopes labelled RAINY DAY, ANG PAO, HOLIDAY.
+- Shot 4 needs the on-screen text &quot;Rule 1: rainy day first.&quot;
+Keep every other shot. Show me the revised storyboard.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — opening first, then previews (flova-video-create)</span><button onclick="copyText('l3p3')" aria-label="Copy PROMPT D — opening first, then previews (flova-video-create)">Copy</button></div><pre id="l3p3">Use the flova-video-create skill. The storyboard is APPROVED.
+
+Make the opening (shots 1-2) first as previews and stop, so I
+can check the look and Rachel&#x27;s and Ah Ma&#x27;s voices. On my OK,
+preview the other shots. Narration in Rachel&#x27;s voice, gentle
+piano music. No captions or text in the shots: they go on in
+the edit. Render finals only for the previews I approve, then
+assemble the rough cut and export v1 at 720p. Show the credit
+cost before each round.</pre></section><h2 id="lab04">Lab 04 — Review and Refine the Edit</h2><p class="sub">Flova (Storyboard, Timeline, chat) + LahLah Video (optional) + QC checklist · <a href="lab-04-review-and-refine-the-edit/prompts.html">lab prompt page</a> · <a href="lab-04-review-and-refine-the-edit/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — targeted fixes in Flova</span><button onclick="copyText('l4p0')" aria-label="Copy PROMPT A — targeted fixes in Flova">Copy</button></div><pre id="l4p0">Make these three changes to the current cut and keep
+everything else exactly as it is:
+
+1. Shot 4 drags. Shorten it to 8 seconds and add a quick
+   montage of three payday transfers.
+2. The music is too loud under the narration. Duck the music
+   by about 8 dB whenever Rachel speaks.
+3. In shot 5 Rachel&#x27;s glasses are missing. Regenerate shot 5
+   only, using @Rachel exactly.
+
+Then regenerate the auto captions, check every caption against
+the narration, and show me the updated timeline.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — finish the cut (flova-video-edit)</span><button onclick="copyText('l4p1')" aria-label="Copy PROMPT B — finish the cut (flova-video-edit)">Copy</button></div><pre id="l4p1">Use the flova-video-edit skill to finish EP01 v2.
+Route: [Flova timeline | LahLah Video].
+
+- Name cards the first time we meet Rachel (&quot;Rachel Tan, 29&quot;)
+  and Ah Ma (&quot;Ah Ma, 74&quot;).
+- Captions on every spoken line, two lines at most, above the
+  bottom 35% of the frame.
+- Music ducked under the narration; end card held 4 s with the
+  call to action and the disclaimer.
+- Export EP01_v2.mp4 at 1080x1920 and give me the QC table
+  measured from the file.
+
+LahLah Video: export the shots as S01-SH01.mp4 ..., run
+make_lahlah_edit.py on the folder, open lahlah-edit.json.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — ask the agent to check its work</span><button onclick="copyText('l4p2')" aria-label="Copy PROMPT C — ask the agent to check its work">Copy</button></div><pre id="l4p2">Before I export, list for this cut: total duration, aspect
+ratio, resolution, frame rate, whether captions are on every
+spoken line, and any shot where a character&#x27;s look differs
+from their Element. Do not change anything — just report.</pre></section><h2 id="lab05">Lab 05 — Hermes, Flova, Skills and a Compliance Review</h2><p class="sub">Hermes Agent (Desktop or CLI) + Flova CLI · <a href="lab-05-hermes-flova-skills-and-compliance/prompts.html">lab prompt page</a> · <a href="lab-05-hermes-flova-skills-and-compliance/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">COMMANDS — install Hermes (macOS / Linux / WSL2)</span><button onclick="copyText('l5p0')" aria-label="Copy COMMANDS — install Hermes (macOS / Linux / WSL2)">Copy</button></div><pre id="l5p0">curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+hermes setup          # choose a model provider and sign in
+hermes doctor         # check the install
+hermes skills list    # what skills are loaded
+hermes plugins list   # what plugins are installed</pre></section><section class="card"><div class="row"><span class="label">PROMPT A — connect Flova (paste into Hermes)</span><button onclick="copyText('l5p1')" aria-label="Copy PROMPT A — connect Flova (paste into Hermes)">Copy</button></div><pre id="l5p1">Please help me install Flova CLI:
+https://cli.flova.ai/flovaCLI-setup.md
+
+Link the Flova skill into ~/.hermes/skills/flova so Hermes can
+use it. Open the browser for me to sign in. Never print, log or
+save my API key. When you are done, show me that the flova
+skill is listed.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — run the compliance review</span><button onclick="copyText('l5p2')" aria-label="Copy PROMPT B — run the compliance review">Copy</button></div><pre id="l5p2">/kopi-compliance-review Review Episode 1 v2 of Kopi &amp; Coins.
+Use the notes in episode-01-v2-notes.md and, through the Flova
+skill, read the real project state of &quot;EP01 The Rainy-Day Tin&quot;
+(its storyboard, captions, music and export settings).
+
+Write compliance-report.md: one row per finding with the
+standard it breaks, the evidence, the risk (high, medium, low)
+and a proposed remedial action. Mark anything you could not
+verify as UNVERIFIED. Do not change the video.</pre></section><h2 id="lab06">Lab 06 — A Multi-Agent Video Studio on Kanban</h2><p class="sub">Hermes (profiles, Kanban, dashboard, cron) + Flova skill · <a href="lab-06-multi-agent-studio-on-kanban/prompts.html">lab prompt page</a> · <a href="lab-06-multi-agent-studio-on-kanban/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">COMMANDS — create the studio team</span><button onclick="copyText('l6p0')" aria-label="Copy COMMANDS — create the studio team">Copy</button></div><pre id="l6p0">hermes skills install official/creative/kanban-video-orchestrator
+hermes profile create producer
+hermes profile create scriptwriter
+hermes profile create director
+hermes profile create reviewer
+hermes profile create publisher
+# copy assets/profiles/&lt;name&gt;/SOUL.md to ~/.hermes/profiles/&lt;name&gt;/
+hermes kanban init
+hermes gateway start      # runs the Kanban dispatcher
+hermes dashboard          # opens the board in your browser</pre></section><section class="card"><div class="row"><span class="label">PROMPT A — to the producer</span><button onclick="copyText('l6p1')" aria-label="Copy PROMPT A — to the producer">Copy</button></div><pre id="l6p1">/kanban-video-orchestrator Produce Episode 2 of Kopi &amp; Coins,
+&quot;Daniel&#x27;s Bonus&quot;, from episode-02-brief.md: 60 seconds, 9:16,
+same characters and style as Episode 1.
+
+Team: producer (you, never renders), scriptwriter, director
+(uses the flova skill), reviewer (uses kopi-compliance-review,
+never edits), publisher.
+
+Write brief.md and wait for my confirmation. Then create the
+Kanban tasks in this order, each depending on the one before:
+script -&gt; storyboard -&gt; Flova draft -&gt; compliance and story
+review -&gt; human approval (assigned to me) -&gt; private upload
+plan. The publisher must not start until I comment APPROVED.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — the adoption plan</span><button onclick="copyText('l6p2')" aria-label="Copy PROMPT B — the adoption plan">Copy</button></div><pre id="l6p2">Draft adoption-plan.md for rolling out Hermes and Flova
+across the Kopi &amp; Coins studio. Include:
+- the problem it solves and today&#x27;s baseline (time, cost,
+  rework per episode - use our Episode 1 log)
+- a four-week pilot: scope, team, success measures
+- the metrics we will track every week
+- training and support for two editors and a producer
+- governance: approval gates, API keys, credit limits,
+  compliance checks, AI-content labelling
+- risks and how we reduce them
+- the decision point to scale, stop or change.</pre></section></main><div id="toast" class="toast" role="status" aria-live="polite">Copied — paste it into the agent</div><script>
+function copyText(id){const t=document.getElementById(id).innerText;
+const done=()=>{const s=document.getElementById('toast');s.classList.add('show');
+setTimeout(()=>s.classList.remove('show'),1400)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);
+a.select();document.execCommand('copy');a.remove();done()}}
+</script></body></html>

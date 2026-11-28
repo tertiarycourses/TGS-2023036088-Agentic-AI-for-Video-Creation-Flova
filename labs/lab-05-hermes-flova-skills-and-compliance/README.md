@@ -1,7 +1,7 @@
 # Lab 05 — Hermes, Flova, Skills and a Compliance Review
 
 **Course:** Agentic AI for Video Creation (TGS-2023036088)  
-**Day 2 · Topic 3 · about 60 minutes · slides 118–123 · K4, A6**  
+**Day 2 · Topic 3 · about 60 minutes · slides 124–129 · K4, A6**  
 **Agent:** Hermes Agent (Desktop or CLI) + Flova CLI  
 **Features:** Install Hermes · connect Flova · hub skills · plugins · a custom compliance skill · remedial action plan
 
@@ -41,7 +41,7 @@ Hermes with Flova connected, the kopi-compliance-review skill, and compliance-re
 2. **Connect Flova** — Paste the Flova setup prompt into Hermes. Sign in when the browser opens. Never paste the key into a file.
 3. **Check the skills** — Run hermes skills list. Confirm flova is there; install youtube-content if it is missing.
 4. **Look at plugins** — Run hermes plugins list. Enable the plugin the trainer names; note how a plugin differs from a skill.
-5. **Add the compliance skill** — Copy the folder assets/skills/kopi-compliance-review into ~/.hermes/skills/. Start a new chat so Hermes loads it.
+5. **Add the skills** — Copy assets/skills/kopi-compliance-review and the four ../skills/flova-* folders into ~/.hermes/skills/. Start a new chat so Hermes loads them.
 6. **Run the review** — Prompt B runs /kopi-compliance-review on Episode 1 v2 and writes compliance-report.md.
 7. **Plan the remedies** — Check every finding. Complete the remedial action plan: owner, action, due date.
 
@@ -71,8 +71,8 @@ hermes plugins list   # what plugins are installed
 
 > /kopi-compliance-review Review Episode 1 v2 of Kopi & Coins.
 > Use the notes in episode-01-v2-notes.md and, through the Flova
-> skill, read the real project state of "EP01 The Rainy-Day Tin":
-> its storyboard, captions, music and export settings.
+> skill, read the real project state of "EP01 The Rainy-Day Tin"
+> (its storyboard, captions, music and export settings).
 >
 > Write compliance-report.md: one row per finding with the
 > standard it breaks, the evidence, the risk (high, medium, low)
@@ -82,7 +82,7 @@ hermes plugins list   # what plugins are installed
 ## Check your work
 
 - [ ] hermes doctor passes and a model answers in chat.
-- [ ] hermes skills list shows flova and kopi-compliance-review.
+- [ ] hermes skills list shows flova, the four flova-* course skills and kopi-compliance-review.
 - [ ] You can explain the difference between a skill, a plugin and MCP.
 - [ ] compliance-report.md has evidence and a risk rating per finding.
 - [ ] Every finding has a remedial action, an owner and a due date.
@@ -98,7 +98,7 @@ hermes plugins list   # what plugins are installed
 
 - Ask Hermes to fix one low-risk finding in Flova (for example the caption line length) and re-run the review.
 
-> **Why it matters:** Standards protect the studio only when they are applied every time. A skill makes the review repeatable; the remedy plan makes it useful.
+> **Standards protect the studio only when they are applied every time. A skill makes the review repeatable; the remedy plan makes it useful.**
 
 ## Next
 

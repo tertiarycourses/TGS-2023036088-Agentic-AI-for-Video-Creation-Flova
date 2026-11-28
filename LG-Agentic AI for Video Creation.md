@@ -1,6 +1,6 @@
 # Agentic AI for Video Creation — Learner Guide
 
-TGS-2023036088 · Version 5.1 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+TGS-2023036088 · Version 5.2 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
 ## How to Use This Guide
 
@@ -27,7 +27,7 @@ Episode 1, The Rainy-Day Tin, teaches the emergency fund. Episode 2, Daniel's Bo
 Over two days you take the series from an idea to a repeatable studio:
 
 - Plan — one AI agent writes and reviews the script (Labs 1-2)
-- Make — a video agent, Flova, produces and fixes it (Labs 3-4)
+- Make — Flova produces and fixes it with four course skills; finish on Flova or in LahLah Video (Labs 3-4)
 - Scale — a Hermes multi-agent team runs the pipeline (Labs 5-6)
 
 ## About This Course
@@ -501,7 +501,7 @@ Figure — Lab 1 workflow (slide 51)
 
 - Ask the agent for a 30-second cut-down of the same script and compare which scenes survive.
 
-Why it matters: The cheapest place to fix a video is the script. Every edit you decide now is a regeneration you will not pay for later.
+The cheapest place to fix a video is the script. Every edit you decide now is a regeneration you will not pay for later.
 
 ### Key ideas for Lab 2
 
@@ -671,7 +671,7 @@ Figure — Lab 2 workflow (slide 64)
 
 - Ask the agent to turn editing-standards.md into a yes/no checklist you can reuse in Lab 4.
 
-Why it matters: Standards written down are standards an agent can follow. Standards in your head are surprises at review time.
+Standards written down are standards an agent can follow. Standards in your head are surprises at review time.
 
 ### Topic 1 recap
 
@@ -685,7 +685,7 @@ Two labs in, you hold everything a crew needs before the first frame.
 
 ## Topic 2 — AI-Assisted Video Editing, Storytelling and Quality Assurance
 
-Slides 71–102 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
+Slides 71–108 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
 
 **Knowledge:** K2 — Types of solutions to rectify quality issues; K3 — Parameters to assess video quality
 
@@ -771,16 +771,29 @@ Flova asks for your brief as a form. Every field is a decision you made in Lab 1
 | Narrative driver / visual style | Character-driven · warm slice-of-life, natural light | The look of every frame. |
 | Sound tonality | Gentle piano; quiet room tone | The emotion under the voice. |
 
-#### Elements: Locking Characters and Props
+#### One Face per Sheet: Elements That Hold for a Series
 
-Elements are Flova's reusable characters and props, each with a reference sheet. Mentioning an Element with @ in a project makes every shot use the same reference — the most effective way to keep a face consistent.
+Elements are Flova's reusable characters, places and props. Mentioning one with @ makes every shot use the same reference, the most effective way to keep a face consistent. Build character sheets on plain mid-grey with three panels: full body front with the face hidden, full body back and a face close-up, so the model sees exactly one face. Give each character one signature detail. Places are empty, wide three-quarter views; props show every state the story needs.
 
-The single biggest lever for consistency in AI video.
+If it appears twice, it gets a sheet. Mention it with @ and every shot uses the same one.
 
-- **Create once** — Describe the character from the bible; Flova designs a reference sheet you can edit or regenerate.
-- **Mention with @** — Put @Rachel in the project chat; every shot uses the same reference.
-- **Faces and props** — Elements work for objects too — the blue tin.
-- **Fix by reference** — When a shot drifts, regenerate that shot "using @Rachel exactly".
+- **Characters: grey, three panels** — Full body front with the face hidden, full body back, face close-up. One face, so the model never picks between two.
+- **Places: empty and three-quarter** — A wide view that shows the layout, so a new angle does not make the model guess the room.
+- **Props: every state** — The blue tin closed, open, envelopes out, the dent up close.
+- **Fix by reference** — When a shot drifts, regenerate that shot only, "using @Rachel exactly".
+
+#### Four Flova Skills Carry the Studio's Method
+
+A Flova Skill is a reusable workflow the Agent follows. The course ships four as folders with a SKILL.md: flova-reference-sheets, flova-storyboard, flova-video-create and flova-video-edit. Upload each folder once from the input box (+, Skills, Upload local Skill file, Folder) and enable it. The same folders work in Hermes, which drives Flova through the Flova CLI skill. The method inside comes from creators who publish AI micro-dramas daily.
+
+Upload the folders once (+ → Skills → Upload local Skill file → Folder). Hermes reads the same folders in Lab 5.
+
+| Skill | The job | Lab |
+|---|---|---|
+| flova-reference-sheets | One film look; one-face sheets; rooms and props as Elements. | Lab 3 |
+| flova-storyboard | Creative Brief, five story rules, an image per shot, then stop. | Lab 3 |
+| flova-video-create | Opening first to lock voices; previews, then finals. | Labs 3-4 |
+| flova-video-edit | Finish on Flova's timeline or in LahLah Video; measured QC. | Lab 4 |
 
 #### Pause at Checkpoints or Run Everything?
 
@@ -820,6 +833,20 @@ Lessons from a full AI micro-drama workflow (Isa does AI, 2026).
 1. **Fix only what broke** — Regenerate the bad shots; keep the good ones.
 1. **Caption and export** — Auto captions, then a full-screen check.
 
+#### Five Story Rules That Stop the Swipe
+
+Making an AI drama is easy; making one people finish is hard. Andy Lo reports that about 220,000 AI dramas came out on Douyin in the first half of 2026 and fewer than one in 200 passed 100 million views (his figures, citing DataEye; awaiting verification). His five rules: open on a question; make us care; let the viewer know more than the character; make every beat turn, linked by "but" or "therefore"; and pay off before you open a bigger question. The flova-storyboard skill checks every beat against them.
+
+Fewer than 1 in 200 of 220,000 Douyin AI dramas passed 100M views (Andy Lo, citing DataEye).
+
+| Rule | The test | Episode 1 |
+|---|---|---|
+| Question first | Open on a moment that makes us ask why; hold the answer back. | The laptop dies the night before the pitch. |
+| Make us care | The hero is kind or fair and gets hurt for it. | Rachel stays late for the client; her laptop dies anyway. |
+| The viewer knows more | Show a danger the character cannot see. | We see $312 in her account before she admits it. |
+| Every beat turns | Link beats with "but" or "therefore", never "and then". | She asks Ah Ma, but Ah Ma opens the tin. |
+| Payoff, then reopen | Give the win, then a bigger question. | The cracked phone is handled; Daniel's bonus is next. |
+
 #### Directing a Video Agent
 
 Six habits that turn credits into a usable cut.
@@ -837,20 +864,22 @@ Six habits that turn credits into a usable cut.
 
 **Goal:** Direct a video agent through brief, storyboard, generation and assembly — confirming at each checkpoint instead of hoping.
 
-**You'll produce:** Flova project "EP01 The Rainy-Day Tin" with three Elements, an approved storyboard and rough cut v1 exported
+**You'll produce:** The Flova skills uploaded; Flova project "EP01 The Rainy-Day Tin" with four Elements, an approved storyboard and rough cut v1 exported
 
-**Agent:** Flova (flova.ai) — an AI video agent  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 83–87
+**Agent:** Flova (flova.ai) — an AI video agent, with the course's Flova skills  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 85–91
 
 **Lab folder:** labs/lab-03-create-episode-1-in-flova/ — assets/flova-prompts.md, assets/element-prompts.md, assets/checkpoint-log-template.md
 
 ![Figure](courseware/assets/lg/lab-03-workflow.png)
 
-Figure — Lab 3 workflow (slide 84)
+Figure — Lab 3 workflow (slide 86)
 
 **Why each step matters**
 
 - Flova calls itself an all-in-one video agent: one chat that writes, storyboards, generates images, video, voice and music, and edits the timeline. You stay the director.
-- Elements are Flova's reusable characters and props. Building them first, from your character bible, is what keeps Rachel the same person in shot 1 and shot 5.
+- A Flova Skill is a reusable workflow the Agent follows. The course ships four (flova-reference-sheets, flova-storyboard, flova-video-create, flova-video-edit); you upload the folders once and every project can use them. Hermes reads the same folders in Lab 5.
+- Elements are Flova's reusable characters, places and props. The sheet rule keeps them consistent: plain grey, full body front with the face hidden, full body back, face close-up — one face, so the model never picks between two. Rooms are empty and three-quarter wide; props show every state.
+- Pictures cost a fraction of video. Storyboard images from the Elements let you fix faces and framing before you pay for a shot; previews come before final renders for the same reason.
 - The Creative Brief card asks for project name, video type, target audience, output language, aspect ratio, duration, narrative driver, visual style and sound tonality. These are the same decisions you made in Lab 1.
 - Choose to pause at key checkpoints rather than run everything in one pass. A checkpoint costs you a minute; a wrong generation costs credits.
 - Generation runs in parallel and uses credits by model, length and resolution. Export the first cut at 720p; you will export the final at 1080p in Lab 4.
@@ -858,35 +887,46 @@ Figure — Lab 3 workflow (slide 84)
 **Step-by-step**
 
 1. **Sign in** — Go to flova.ai and sign up or sign in. Check your credits; use the trainer's team account if you are short.
-1. **Create Elements** — In Element, create Rachel, Ah Ma and the blue tin from your character bible (element-prompts.md).
-1. **Start the project** — Projects → Create new. Mention the three Elements with @ and paste Prompt A.
-1. **Fill the Creative Brief** — Set 9:16, 60 seconds, English, your audience and style. Choose to pause at key checkpoints.
-1. **Check the storyboard** — Compare Flova's storyboard with yours. Prompt B corrects shots that differ.
-1. **Approve the look** — At the visual-assets checkpoint, check every face against the Elements before you confirm.
+1. **Upload the skills** — + → Skills → Upload local Skill file → Folder: upload each flova-* folder in ../skills. Enable them.
+1. **Build the Elements** — Prompt A (flova-reference-sheets): Rachel, Ah Ma, the tin and the HDB living room. Approve each sheet.
+1. **Brief and storyboard** — Prompt B (flova-storyboard): Creative Brief, five story rules, one image per shot; it pauses for you.
+1. **Check the storyboard** — Compare it with yours; Prompt C corrects shots that differ. Check every face, then reply APPROVED.
+1. **Opening first, previews** — Prompt D (flova-video-create): the opening to lock the voices, then previews; finals only for approved previews.
 1. **Rough cut and export** — Let Flova assemble the rough cut. Export v1 at 720p. Log every checkpoint decision.
 
-**PROMPT A — start the project in Flova**
+**PROMPT A — build the Elements (flova-reference-sheets)**
 
-> Create Episode 1 of Kopi & Coins, "The Rainy-Day Tin": a 60-second vertical (9:16) money story for young working adults in Singapore. Use @Rachel, @AhMa and @BlueTin as the cast and prop, and keep their look exactly as in the Elements.
+> Use the flova-reference-sheets skill.
 
-> Follow this storyboard (attached as storyboard.md): six shots - the dead laptop and the $1,400 repair quote, the video call with Ah Ma, the blue tin full of labelled envelopes, Rachel setting up three savings buckets on payday, six months later paying calmly for a cracked phone, and the end card.
+> Film look for every prompt: warm slice-of-life look, soft natural window light, kopi brown, cream and teal accents, gentle film grain, Singapore HDB interiors.
 
-> Warm, hopeful, slice-of-life; soft natural light; Singapore HDB home. Narration in Rachel's voice, gentle piano music. Burn-in captions. End card: "Start your rainy-day tin this payday." and "For general education only. Not financial advice."
+> Make Elements for @Rachel, @AhMa, @BlueTin and @HDB_living_room from the character bible (attached). Rachel: round tortoiseshell glasses, mustard-yellow cardigan. Ah Ma: jade bangle on the left wrist, floral blouse. Characters: grey sheets, three panels, one face. The room is empty, in a wide three-quarter view. The tin: closed, open, envelopes out, the dent close up. Show the credit cost first.
 
-> Pause at each key checkpoint so I can review before you continue.
+**PROMPT B — brief and storyboard (flova-storyboard)**
 
-**PROMPT B — correct the storyboard**
+> Use the flova-storyboard skill. Create Episode 1 of Kopi & Coins, "The Rainy-Day Tin": a 60-second vertical (9:16) money story for young working adults in Singapore, cast @Rachel, @AhMa and @BlueTin, set in @HDB_living_room.
+
+> Follow my storyboard (attached): six shots - the dead laptop and the $1,400 quote, the video call with Ah Ma, the blue tin, three savings buckets on payday, six months later paying calmly for a cracked phone, and the end card. Check it against the five story rules, draw one image per shot, and pause for my approval before any video.
+
+**PROMPT C — correct the storyboard**
 
 > Before generating, change the storyboard to match mine:
 > - Shot 2 is a medium shot. Keep Rachel on the left of frame and Ah Ma on the right for the whole call.
 > - Shot 3 is a close-up insert of the tin. The lid opens to show three envelopes labelled RAINY DAY, ANG PAO, HOLIDAY.
 > - Shot 4 needs the on-screen text "Rule 1: rainy day first." Keep every other shot. Show me the revised storyboard.
 
+**PROMPT D — opening first, then previews (flova-video-create)**
+
+> Use the flova-video-create skill. The storyboard is APPROVED.
+
+> Make the opening (shots 1-2) first as previews and stop, so I can check the look and Rachel's and Ah Ma's voices. On my OK, preview the other shots. Narration in Rachel's voice, gentle piano music. No captions or text in the shots: they go on in the edit. Render finals only for the previews I approve, then assemble the rough cut and export v1 at 720p. Show the credit cost before each round.
+
 **Check your work**
 
-- ☐  Rachel, Ah Ma and the blue tin exist as Elements.
+- ☐  The four flova-* skills are uploaded and enabled.
+- ☐  Rachel, Ah Ma, the blue tin and the HDB living room exist as Elements; each character sheet shows exactly one face.
 - ☐  The Creative Brief is set to 9:16, 60 seconds and English.
-- ☐  You paused at the storyboard and visual-asset checkpoints.
+- ☐  You paused at the storyboard checkpoint; the opening was previewed and the voices approved before the other shots.
 - ☐  The storyboard matches your six shots (or you recorded why not).
 - ☐  Rachel looks the same in every shot of the rough cut.
 - ☐  v1 is exported and your checkpoint log is saved.
@@ -901,7 +941,7 @@ Figure — Lab 3 workflow (slide 84)
 
 - Ask Flova to save your workflow as a Skill so Episode 2 can reuse the brief and style.
 
-Why it matters: A video agent multiplies your decisions. Clear direction at the checkpoints is what turns credits into a usable cut.
+A video agent multiplies your decisions. Clear direction at the checkpoints is what turns credits into a usable cut.
 
 ### Key ideas for Lab 4
 
@@ -991,6 +1031,18 @@ Four places to make a change — from cheapest to most expensive.
 - **The storyboard** — Edit a shot's description, duration or camera before regenerating it.
 - **Regenerate** — Re-make one shot with locked Elements — the costly option, used last.
 
+#### Finish on Flova, or Hand Off to LahLah Video
+
+Flova's timeline can finish most episodes: trims, captions, volumes and text, with a separate timeline per version. For a CapCut-style desktop editor with voice commands, export the shots, run make_lahlah_edit.py to write lahlah-edit.json, and open it in LahLah Video. Teams already in CapCut can export Flova's CapCut editing draft. Every route ends with a QC table measured from the exported file.
+
+The flova-video-edit skill picks the route. The recipe is the same: name cards, captions, music under voices, -14 LUFS.
+
+| Route | When | How |
+|---|---|---|
+| Flova timeline | Trims, captions, volumes and text are enough. | One timeline per version; export 1080p. |
+| LahLah Video | You want a desktop editor, voice commands or Claude driving the edit. | Export the shots, run make_lahlah_edit.py, open lahlah-edit.json. |
+| CapCut | Your team already edits in CapCut. | Export Flova's CapCut editing draft with its media. |
+
 #### The Technical QC Procedure
 
 Technical QC compares the edited footage with measurable targets: resolution, frame rate, duration, loudness, captions and continuity. Record the actual value, the target and PASS or FAIL, so that anyone can repeat the check.
@@ -1034,13 +1086,13 @@ ffmpeg -i EP01_v2.mp4 -af loudnorm=print_format=summary -f null -
 
 **You'll produce:** story-review.md, qc-report.md and EP01 v2 exported at 1080p
 
-**Agent:** Flova (Storyboard, Timeline, chat) + QC checklist  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 97–101
+**Agent:** Flova (Storyboard, Timeline, chat) + LahLah Video (optional) + QC checklist  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 102–107
 
-**Lab folder:** labs/lab-04-review-and-refine-the-edit/ — assets/story-review-template.md, assets/qc-checklist.md, assets/fix-log-template.md, assets/sample/qc-report.md
+**Lab folder:** labs/lab-04-review-and-refine-the-edit/ — assets/story-review-template.md, assets/qc-checklist.md, assets/fix-log-template.md, assets/sample/qc-report.md, assets/make_lahlah_edit.py
 
 ![Figure](courseware/assets/lg/lab-04-workflow.png)
 
-Figure — Lab 4 workflow (slide 98)
+Figure — Lab 4 workflow (slide 103)
 
 **Why each step matters**
 
@@ -1049,6 +1101,7 @@ Figure — Lab 4 workflow (slide 98)
 - Parameters are the measurable qualities of a video: resolution, aspect ratio, frame rate, duration, loudness and peaks, dialogue clarity, sync, caption accuracy and timing, colour and exposure consistency, and continuity (K3).
 - Match each issue to a solution type (K2): regenerate one shot with locked references, re-time or trim on the timeline, lower the music under the voice, correct the captions, add a missing disclaimer, or replace an asset whose rights are unclear.
 - Regenerate only the broken shot. Regenerating the whole episode spends credits and can break shots that were already right.
+- Finish where you work best. Flova's timeline trims, captions and sets volumes; for a CapCut-style desktop editor, export the shots, run make_lahlah_edit.py, and open lahlah-edit.json in LahLah Video. The recipe is the same: each name on screen the first time we meet them, captions above the app buttons, music under the voice, about -14 LUFS.
 
 **Step-by-step**
 
@@ -1057,7 +1110,7 @@ Figure — Lab 4 workflow (slide 98)
 1. **Check the parameters** — Work through qc-checklist.md: resolution, aspect ratio, frame rate, duration, loudness, captions, continuity.
 1. **Choose three fixes** — Pick the three issues that matter most and the solution type for each.
 1. **Fix in Flova** — Use Prompt A in the project chat; use the Timeline for timing and volume. Regenerate single shots only.
-1. **Export v2** — Export at 1080p. Re-check the failed items and record the result in the fix log.
+1. **Finish and export v2** — Prompt B (flova-video-edit): on Flova's timeline or in LahLah Video. Export 1080p; re-check.
 
 **PROMPT A — targeted fixes in Flova**
 
@@ -1069,7 +1122,18 @@ Figure — Lab 4 workflow (slide 98)
 
 > Then regenerate the auto captions, check every caption against the narration, and show me the updated timeline.
 
-**PROMPT B — ask the agent to check its work**
+**PROMPT B — finish the cut (flova-video-edit)**
+
+> Use the flova-video-edit skill to finish EP01 v2. Route: [Flova timeline | LahLah Video].
+
+> - Name cards the first time we meet Rachel ("Rachel Tan, 29") and Ah Ma ("Ah Ma, 74").
+> - Captions on every spoken line, two lines at most, above the bottom 35% of the frame.
+> - Music ducked under the narration; end card held 4 s with the call to action and the disclaimer.
+> - Export EP01_v2.mp4 at 1080x1920 and give me the QC table measured from the file.
+
+> LahLah Video: export the shots as S01-SH01.mp4 ..., run make_lahlah_edit.py on the folder, open lahlah-edit.json.
+
+**PROMPT C — ask the agent to check its work**
 
 > Before I export, list for this cut: total duration, aspect ratio, resolution, frame rate, whether captions are on every spoken line, and any shot where a character's look differs from their Element. Do not change anything — just report.
 
@@ -1079,11 +1143,12 @@ Figure — Lab 4 workflow (slide 98)
 - ☐  qc-report.md records a value and PASS or FAIL for every parameter.
 - ☐  Each of your three fixes names its solution type.
 - ☐  Only the broken shots were regenerated.
-- ☐  v2 is 1080x1920, about 60 seconds, captions on, disclaimer on the end card.
+- ☐  v2 is 1080x1920, about 60 seconds, with name cards, captions and the disclaimer on the end card, finished with the flova-video-edit skill (Flova or LahLah Video).
 - ☐  The fix log shows each failed item re-checked after the fix.
 
 **If it goes wrong**
 
+- **LahLah Video will not open the edit** — Keep lahlah-edit.json in the same folder as the shots, named S01-SH01.mp4 and so on; or import the clips by hand.
 - **Cannot measure loudness in Flova** — Use the Timeline volume and your ears for class; the trainer shows a loudness meter (for example ffmpeg loudnorm) on the projector.
 - **The regenerated shot still differs** — Attach the Element image directly and repeat the five fixed traits in the prompt.
 
@@ -1091,7 +1156,7 @@ Figure — Lab 4 workflow (slide 98)
 
 - Export a 15-second teaser from the same project for an Instagram Story.
 
-Why it matters: Review is where taste meets measurement. Fix the three things that matter, prove they are fixed, and stop.
+Review is where taste meets measurement. Fix the three things that matter, prove they are fixed, and stop.
 
 ### Topic 2 recap
 
@@ -1105,7 +1170,7 @@ From brief to v2 at 1080p, with every fix on record.
 
 ## Topic 3 — Workflow Optimisation, Industry Compliance and Emerging Video Technologies
 
-Slides 103–143 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
+Slides 109–149 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
 
 **Knowledge:** K4 — Industry quality standards; K5 — Technologies that improve efficiency and quality of video edits
 
@@ -1197,6 +1262,7 @@ Skills listed on the Hermes Skills Hub (checked 8 Oct 2026).
 | manim-video | Built-in | Mathematical and explainer animations (Manim). |
 | hyperframes | Optional | Renders MP4 or WebM video from HTML compositions. |
 | kopi-compliance-review | Your own | The studio's standards as a repeatable review (Lab 5). |
+| flova-* (four) | Course | The studio's Flova method: sheets, storyboard, shots, cut (Labs 3-4). |
 
 #### Plugins: Code That Extends Hermes
 
@@ -1316,13 +1382,13 @@ Never edit the video. Never approve - only a human approves.
 
 **You'll produce:** Hermes with Flova connected, the kopi-compliance-review skill, and compliance-report.md with remedial actions for EP01 v2
 
-**Agent:** Hermes Agent (Desktop or CLI) + Flova CLI  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 118–123
+**Agent:** Hermes Agent (Desktop or CLI) + Flova CLI  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 124–129
 
 **Lab folder:** labs/lab-05-hermes-flova-skills-and-compliance/ — assets/skills/kopi-compliance-review/SKILL.md, assets/skills/kopi-compliance-review/references/standards.md, assets/episode-01-v2-notes.md, assets/remedial-action-template.md, assets/sample/compliance-report.md
 
 ![Figure](courseware/assets/lg/lab-05-workflow.png)
 
-Figure — Lab 5 workflow (slide 119)
+Figure — Lab 5 workflow (slide 125)
 
 **Why each step matters**
 
@@ -1338,7 +1404,7 @@ Figure — Lab 5 workflow (slide 119)
 1. **Connect Flova** — Paste the Flova setup prompt into Hermes. Sign in when the browser opens. Never paste the key into a file.
 1. **Check the skills** — Run hermes skills list. Confirm flova is there; install youtube-content if it is missing.
 1. **Look at plugins** — Run hermes plugins list. Enable the plugin the trainer names; note how a plugin differs from a skill.
-1. **Add the compliance skill** — Copy the folder assets/skills/kopi-compliance-review into ~/.hermes/skills/. Start a new chat so Hermes loads it.
+1. **Add the skills** — Copy assets/skills/kopi-compliance-review and the four ../skills/flova-* folders into ~/.hermes/skills/. Start a new chat so Hermes loads them.
 1. **Run the review** — Prompt B runs /kopi-compliance-review on Episode 1 v2 and writes compliance-report.md.
 1. **Plan the remedies** — Check every finding. Complete the remedial action plan: owner, action, due date.
 
@@ -1361,15 +1427,14 @@ hermes plugins list   # what plugins are installed
 
 **PROMPT B — run the compliance review**
 
-> /kopi-compliance-review Review Episode 1 v2 of Kopi & Coins. Use the notes in episode-01-v2-notes.md and, through the Flova skill, read the real project state of "EP01 The Rainy-Day Tin":
-> its storyboard, captions, music and export settings.
+> /kopi-compliance-review Review Episode 1 v2 of Kopi & Coins. Use the notes in episode-01-v2-notes.md and, through the Flova skill, read the real project state of "EP01 The Rainy-Day Tin" (its storyboard, captions, music and export settings).
 
 > Write compliance-report.md: one row per finding with the standard it breaks, the evidence, the risk (high, medium, low) and a proposed remedial action. Mark anything you could not verify as UNVERIFIED. Do not change the video.
 
 **Check your work**
 
 - ☐  hermes doctor passes and a model answers in chat.
-- ☐  hermes skills list shows flova and kopi-compliance-review.
+- ☐  hermes skills list shows flova, the four flova-* course skills and kopi-compliance-review.
 - ☐  You can explain the difference between a skill, a plugin and MCP.
 - ☐  compliance-report.md has evidence and a risk rating per finding.
 - ☐  Every finding has a remedial action, an owner and a due date.
@@ -1385,7 +1450,7 @@ hermes plugins list   # what plugins are installed
 
 - Ask Hermes to fix one low-risk finding in Flova (for example the caption line length) and re-run the review.
 
-Why it matters: Standards protect the studio only when they are applied every time. A skill makes the review repeatable; the remedy plan makes it useful.
+Standards protect the studio only when they are applied every time. A skill makes the review repeatable; the remedy plan makes it useful.
 
 ### Key ideas for Lab 6
 
@@ -1510,13 +1575,13 @@ Track these weekly during the pilot. Decide with numbers.
 
 **You'll produce:** Five profiles, a Kanban board with the Episode 2 dependency chain, an EP02 draft in Flova, a paused weekly schedule and adoption-plan.md
 
-**Agent:** Hermes (profiles, Kanban, dashboard, cron) + Flova skill  ·  **Time:** 50 min  ·  **K & A:** K5, A7  ·  **Slides:** 133–138
+**Agent:** Hermes (profiles, Kanban, dashboard, cron) + Flova skill  ·  **Time:** 50 min  ·  **K & A:** K5, A7  ·  **Slides:** 139–144
 
 **Lab folder:** labs/lab-06-multi-agent-studio-on-kanban/ — assets/profiles/producer/SOUL.md, assets/profiles/scriptwriter/SOUL.md, assets/profiles/director/SOUL.md, assets/profiles/reviewer/SOUL.md, assets/profiles/publisher/SOUL.md, assets/episode-02-brief.md, assets/kanban-commands.md, assets/adoption-plan-template.md
 
 ![Figure](courseware/assets/lg/lab-06-workflow.png)
 
-Figure — Lab 6 workflow (slide 134)
+Figure — Lab 6 workflow (slide 140)
 
 **Why each step matters**
 
@@ -1590,7 +1655,7 @@ hermes dashboard          # opens the board in your browser
 
 - Connect Telegram to the gateway so Priya can approve from her phone.
 
-Why it matters: Agents scale the work; Kanban keeps it in order; the approval card keeps a person responsible.
+Agents scale the work; Kanban keeps it in order; the approval card keeps a person responsible.
 
 ### Key ideas: the ethics of GenAI video
 
@@ -1687,6 +1752,8 @@ Two days, three kinds of agent, one series.
 - Flova AI — https://www.flova.ai/en/
 - Flova CLI for AI Agents — https://www.flova.ai/en/agent-cli/
 - Flova CLI setup guide — https://cli.flova.ai/flovaCLI-setup.md
+- Flova docs — Create and Manage Skills — https://www.flova.ai/en/docs/features/skill/create-edit/
+- LahLah Video (GitHub) — https://github.com/alfredang/LahLahVideo
 - Flova pricing and credits FAQ — https://www.flova.ai/en/pricing/
 - Hermes Agent — https://hermes-agent.nousresearch.com/
 - Hermes Agent documentation — https://hermes-agent.nousresearch.com/docs
